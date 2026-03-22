@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.2].define(version: 2026_03_21_174439) do
+ActiveRecord::Schema[7.2].define(version: 2026_03_22_091813) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
@@ -53,6 +53,17 @@ ActiveRecord::Schema[7.2].define(version: 2026_03_21_174439) do
     t.index ["purchaser_id"], name: "index_purchases_on_purchaser_id"
   end
 
+  create_table "ratings", force: :cascade do |t|
+    t.string "comment", null: false
+    t.integer "score", null: false
+    t.bigint "purchase_id", null: false
+    t.bigint "author_id", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["author_id"], name: "index_ratings_on_author_id"
+    t.index ["purchase_id"], name: "index_ratings_on_purchase_id"
+  end
+
   create_table "user_accounts", force: :cascade do |t|
     t.string "username", null: false
     t.string "password_digest", null: false
@@ -83,5 +94,7 @@ ActiveRecord::Schema[7.2].define(version: 2026_03_21_174439) do
   add_foreign_key "products", "users"
   add_foreign_key "purchases", "products"
   add_foreign_key "purchases", "users", column: "purchaser_id"
+  add_foreign_key "ratings", "purchases"
+  add_foreign_key "ratings", "users", column: "author_id"
   add_foreign_key "user_accounts", "users"
 end
