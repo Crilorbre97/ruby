@@ -4,3 +4,8 @@ sara_purchase:
   price: 1000
   product: iphone_15
   purchaser: sara_user
+
+sara_purchase_call_of_duty:
+  price: 55
+  product: call_of_duty
+  purchaser: sara_user

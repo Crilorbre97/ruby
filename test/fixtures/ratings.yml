@@ -1,0 +1,7 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+sara_iphone:
+  comment: El iphone funciona correctamente
+  score: 3
+  purchase: sara_purchase
+  author: sara_user
