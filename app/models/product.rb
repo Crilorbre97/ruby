@@ -33,6 +33,10 @@ class Product < ApplicationRecord
 
   paginates_per 10
 
+  scope :not_sold, -> {
+    where.missing(:purchase)
+  }
+
   def is_owner?
     user_id == Current.user&.id
   end

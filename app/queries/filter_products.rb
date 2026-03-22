@@ -18,7 +18,7 @@ class FilterProducts
   private
 
   def initial_scope
-    Product.all
+    Product.not_sold
   end
 
   def filter_by_title(scoped, title)
