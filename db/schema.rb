@@ -54,7 +54,7 @@ ActiveRecord::Schema[7.2].define(version: 2026_03_22_091813) do
   end
 
   create_table "ratings", force: :cascade do |t|
-    t.string "comment", null: false
+    t.text "comment", null: false
     t.integer "score", null: false
     t.bigint "purchase_id", null: false
     t.bigint "author_id", null: false
