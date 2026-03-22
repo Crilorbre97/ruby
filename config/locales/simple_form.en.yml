@@ -58,3 +58,6 @@ en:
       session_form:
         username: Username
         password: Password
+      rating:
+        comment: Comment
+        score: Score

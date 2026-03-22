@@ -1,6 +1,7 @@
 en:
   common:
     confirm: ¿Are you sure?
+    back: Go back
   activerecord:
     models:
     attributes:
@@ -18,6 +19,11 @@ en:
         price: Precio
         created_at: Created at
         updated_at: Updated at
+      rating:
+        comment: Comentario
+        score: Valoración
+        created_at: Fecha creación
+        updated_at: Fecha actualización
     errors:
       model:
         user_account:
@@ -119,3 +125,11 @@ en:
     show:
       title: Purchase details
       purchases: Purchases
+      add_comment: Add comment
+    rating:
+      title: Comentario
+  ratings:
+    new:
+      title: Add comment
+    form:
+      new: Add

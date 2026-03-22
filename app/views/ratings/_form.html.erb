@@ -1,0 +1,8 @@
+<%= simple_form_for [@purchase, @rating] do |f| %>
+
+    <%= f.input :comment %>
+    <%= f.input :score, collection: 1..5 %>
+
+    <%= f.button :submit, t(".new") %>
+
+<% end %>

@@ -1,5 +1,5 @@
 <div>
     <%= purchase.product.title %>
     <%= purchase.price %>
-    <%= link_to t(".show_details"), purchase_path(purchase.id) %>
+    <%= link_to t(".show_details"), purchase_path(purchase.id), data: { turbo_prefetch: false } %>
 </div>

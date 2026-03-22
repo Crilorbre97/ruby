@@ -22,6 +22,7 @@
 class Purchase < ApplicationRecord
   belongs_to :product
   belongs_to :purchaser, class_name: "User", default: -> { Current.user }
+  has_one :rating, dependent: :destroy
 
   validates :product_id, uniqueness: true
 end

@@ -29,5 +29,7 @@ Rails.application.routes.draw do
   resources :products
   resources :categories, except: [ :show, :new, :edit, :update ]
   resources :favorites, only: [ :create, :destroy, :index ]
-  resources :purchases, only: [ :index, :create, :show ]
+  resources :purchases, only: [ :index, :create, :show ] do
+    resources :ratings, only: [ :new, :create ]
+  end
 end

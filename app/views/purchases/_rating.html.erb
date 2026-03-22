@@ -1,0 +1,13 @@
+<h3><%= t('.title') %></h3>
+
+<div>
+    <strong><%= Rating.human_attribute_name(:comment) %>:</strong> <%= @purchase.rating.comment %>
+</div>
+
+<div>
+    <strong><%= Rating.human_attribute_name(:score) %>:</strong> <%= @purchase.rating.score %>
+</div>
+
+<div>
+    <strong><%= Rating.human_attribute_name(:created_at) %>:</strong> <%= @purchase.rating.created_at&.strftime("%d-%m-%Y %H:%M") %>
+</div>

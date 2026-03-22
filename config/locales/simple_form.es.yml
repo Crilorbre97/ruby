@@ -29,3 +29,6 @@ es:
       session_form:
         username: Usuario
         password: Contraseña
+      rating:
+        comment: Comentario
+        score: Valoración
