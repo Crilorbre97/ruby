@@ -32,4 +32,9 @@ Rails.application.routes.draw do
   resources :purchases, only: [ :index, :create, :show ] do
     resources :ratings, only: [ :new, :create ]
   end
+  resources :users do
+    member do
+      get :seller_profile
+    end
+  end
 end

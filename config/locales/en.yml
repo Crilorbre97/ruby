@@ -86,7 +86,7 @@ en:
       title: Details
       delete: Delete product
       index: Product list
-      more_products: More products
+      seller_profile: Seller profile
       buy: Buy
     favorite:
       add_favorites: Add to favorites
@@ -111,6 +111,20 @@ en:
       new:
         title: Login
         new: Login
+      create:
+        failed: Incorrect username or password
+  users:
+    seller_profile:
+      title: Seller profile
+    seller_info:
+      title: Seller info
+    seller_products:
+      title: Seller products
+    seller_purchases:
+      title: Seller purchases
+      total_purchases: Total purchases
+    seller_ratings:
+      title: Reviews
   favorites:
     index:
       title: Favorites

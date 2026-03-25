@@ -83,7 +83,7 @@ es:
       title: Detalles
       delete: Borrar producto
       index: Listado productos
-      more_products: Más productos
+      seller_profile: Perfil vendedor
       buy: Comprar
     favorite:
       add_favorites: Añadir a favoritos
@@ -108,6 +108,20 @@ es:
       new:
         title: Inicio sesión
         new: Iniciar sesión
+      create:
+        failed: Usuario o contraseña incorrectos
+  users:
+    seller_profile:
+      title: Perfil vendedor
+    seller_info:
+      title: Datos vendedor
+    seller_products:
+      title: Productos vendedor
+    seller_purchases:
+      title: Ventas
+      total_purchases: Ventas totales
+    seller_ratings:
+      title: Reviews
   favorites:
     index:
       title: Favoritos

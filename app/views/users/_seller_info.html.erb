@@ -1,0 +1,17 @@
+<h3><%= t('.title') %></h3>
+
+<div>
+    <strong><%= User.human_attribute_name(:name) %>:</strong> <%= @user.name %>
+</div>
+
+<div>
+    <strong><%= User.human_attribute_name(:lastname) %>:</strong> <%= @user.lastname %>
+</div>
+
+<div>
+    <strong><%= User.human_attribute_name(:phone) %>:</strong> <%= @user.phone %>
+</div>
+
+<div>
+    <strong><%= User.human_attribute_name(:email) %>:</strong> <%= @user.email %>
+</div>

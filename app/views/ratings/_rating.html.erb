@@ -1,0 +1,15 @@
+<div>
+    <strong><%= rating.author.name %> <%= rating.author.lastname %></strong> - <strong><%= rating.purchase.product.title %></strong>
+</div>
+
+<div>
+    <strong><%= Rating.human_attribute_name(:comment) %>:</strong> <%= rating.comment %>
+</div>
+
+<div>
+    <strong><%= Rating.human_attribute_name(:score) %>:</strong> <%= rating.score %>
+</div>
+
+<div>
+    <strong><%= Rating.human_attribute_name(:created_at) %>:</strong> <%= rating.created_at&.strftime("%d-%m-%Y %H:%M") %>
+</div>

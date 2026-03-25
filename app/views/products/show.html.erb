@@ -18,7 +18,7 @@
     <strong><%= t("simple_form.labels.product.user") %>:</strong>
     <span><%= @product.user.name %> <%= @product.user.lastname %><span>
 
-    <%= link_to t(".more_products"), products_path(filters: { user_id: @product.user.id }), data: { turbo_prefetch: false } %>
+    <%= link_to t(".seller_profile"), seller_profile_user_path(@product.user.id), data: { turbo_prefetch: false } %>
 </div>
 
 

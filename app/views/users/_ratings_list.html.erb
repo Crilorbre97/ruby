@@ -1,0 +1,10 @@
+<div>
+    <strong>Valoración:</strong> 3.2
+</div>
+
+<%= turbo_frame_tag "ratings" do %>
+    <div>
+        <%= render ratings %>
+    </div>
+    <%= paginate ratings %>
+<% end %>
