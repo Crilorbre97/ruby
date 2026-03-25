@@ -125,6 +125,7 @@ en:
       total_purchases: Total purchases
     seller_ratings:
       title: Reviews
+      avg_score: Average score
   favorites:
     index:
       title: Favorites

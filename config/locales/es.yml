@@ -122,6 +122,7 @@ es:
       total_purchases: Ventas totales
     seller_ratings:
       title: Reviews
+      avg_score: Valoración media
   favorites:
     index:
       title: Favoritos
