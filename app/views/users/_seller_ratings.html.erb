@@ -1,7 +1,13 @@
 <h3><%= t('.title') %></h3>
 
-<div>
-    <strong><%= t(".avg_score") %>:</strong> <%= @avg_score %>
-</div>
+<% if @avg_score.present? %>
+    <div>
+        <strong><%= t(".avg_score") %>:</strong> <%= @avg_score %>
+    </div>
+<% else %>
+    <div>
+        <%= t(".no_purchases") %>
+    </div>
+<% end %>
 
 <%= render 'ratings_list', ratings: @ratings %>

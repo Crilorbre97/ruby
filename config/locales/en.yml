@@ -126,6 +126,7 @@ en:
     seller_ratings:
       title: Reviews
       avg_score: Average score
+      no_purchases: There aren't comments
   favorites:
     index:
       title: Favorites

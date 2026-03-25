@@ -123,6 +123,7 @@ es:
     seller_ratings:
       title: Reviews
       avg_score: Valoración media
+      no_purchases: Aún no hay comentarios
   favorites:
     index:
       title: Favoritos
